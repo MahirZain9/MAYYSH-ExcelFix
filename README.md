@@ -1,0 +1,6 @@
+# MAYYSH ALIGN
+Static, dependency-free-to-install browser utility (vendored JSZip). Run `python -m http.server 5173` in this folder and open http://localhost:5173. Alternatively deploy the folder directly to Vercel: Framework Other, no build command, output directory `.`. Git push source files, not the outer ZIP. `npm test` runs matching tests; `npm run build` checks JavaScript syntax only.
+
+Use XLSX or CSV, choose sheet/header, map columns, optionally import master bank, align, review and export. Bank columns: Field, Value, Aliases (pipe-separated), Parent Field, Parent Value. Field names must match target headers. Save bank explicitly to browser storage. Unknown values require approval. If a parent is unresolved, resolve it first. Edit bank to fix missing allowed values and rerun.
+
+Limitations: MVP, not production-certified. XLSX export is a new text-only workbook, not a styled template clone; numeric/date cell types and formatted leading zeros are not preserved. No XLS, macros, formula evaluation, required-field/duplicate validation, persistent mapping profiles or undo. CSV and XLSX processing stays local. Preview limited to 100 rows; export includes all rows. Actual Quick Suvidha template not tested. Browser end-to-end testing still required. JSZip license in vendor folder.
